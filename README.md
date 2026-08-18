@@ -6,6 +6,8 @@
 
 В готовую сборку входит Freedoom Phase 1. Его можно заменить собственным игровым пакетом и другим совместимым WAD.
 
+Демо: [romanvht.github.io/wad-egg/](https://romanvht.github.io/wad-egg/)
+
 ## Подключение
 
 Скопируйте папку `release/egg` на сайт и добавьте перед `</body>`:
