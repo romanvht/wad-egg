@@ -1,0 +1,18 @@
+<IfModule mod_mime.c>
+  AddType application/wasm .wasm
+  AddType application/octet-stream .jsdos
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jsdos|wasm|js|css)$">
+    Header set X-Robots-Tag "noindex, nosnippet"
+  </FilesMatch>
+
+  <FilesMatch "^egg(?:\.min)?\.js$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+
+  <FilesMatch "^freedoom_v[0-9]+\.jsdos$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>

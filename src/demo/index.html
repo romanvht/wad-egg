@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WAD Easter Egg</title>
+  <meta name="description" content="WAD-игра, спрятанная за кодом Конами.">
+  <link rel="stylesheet" href="./demo.min.css?v=__EGG_VERSION__">
+</head>
+<body>
+  <header><nav><span class="logo">WAD Easter Egg</span><span class="meta">v__EGG_VERSION__</span></nav></header>
+  <main>
+    <article>
+      <div class="eyebrow">C:\GAMES&gt; EGG.EXE</div>
+      <h1>Тут точно нет пасхалки</h1>
+      <p class="lead">Это просто страница, тут нет ничего интересного.</p>
+      <div class="rule"></div>
+      <p class="command"><span>Ну если все таки хочется:</span> <code>↑ ↑ ↓ ↓ ← → ← → B A</code><i aria-hidden="true"></i></p>
+      <p>На телефоне можно свайпить в тех же направлениях.</p>
+    </article>
+    <aside>
+      <h2>Быстрый запуск</h2>
+      <div class="panel-body">
+        <p>Ну ладно, ленивая попа, можно не вводить.</p>
+        <button type="button" onclick="Egg.open()">Запустить</button>
+      </div>
+    </aside>
+  </main>
+  <footer><span>READY</span><span>GAME · FREEDOOM PHASE 1</span><span>BUILD __EGG_VERSION__</span></footer>
+
+  <script defer src="./egg/egg.min.js?v=__EGG_VERSION__"></script>
+</body>
+</html>

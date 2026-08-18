@@ -1,0 +1,13 @@
+{
+  "name": "wad-easter-egg",
+  "version": "0.7.8",
+  "private": true,
+  "description": "WAD game easter egg for static websites",
+  "scripts": {
+    "build": "node ./scripts/build.mjs"
+  },
+  "devDependencies": {
+    "clean-css": "5.3.3",
+    "terser": "5.50.0"
+  }
+}
